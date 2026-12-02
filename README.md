@@ -52,7 +52,7 @@ Analyse et conception : **Jules Bourgeois**
 
 - **Code et conception graphique** : © 2026 Jules Bourgeois, tous droits réservés.
 - **Données** (`data.json`, `lignes.json`, `territoires.json`) : bases dérivées de données ouvertes, diffusées sous licence **ODbL**, comme les données SNCF d'origine.
-- **D3.js** (`d3.min.js`) : licence ISC.
+- **D3.js** (`d3.js`) : licence ISC.
 - **Police Inter** (`fonts/`) : licence SIL Open Font License 1.1, voir `fonts/OFL.txt`.
 
 Détails dans [LICENSE](LICENSE).
